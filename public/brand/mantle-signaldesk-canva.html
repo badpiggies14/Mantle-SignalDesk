@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mantle SignalDesk Logo</title>
+    <style>
+      :root {
+        --ink: #071712;
+        --graphite: #0e2b22;
+        --moss: #1f7a4d;
+        --mint: #9cf2bf;
+        --cyan: #50d5c8;
+        --gold: #e2b953;
+        --paper: #f7f4ea;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--graphite);
+        font-family: Inter, Arial, sans-serif;
+      }
+
+      .artboard {
+        display: grid;
+        min-height: 1024px;
+        place-items: center;
+        background:
+          linear-gradient(rgba(14, 43, 34, 0.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(14, 43, 34, 0.045) 1px, transparent 1px),
+          radial-gradient(circle at 22% 18%, rgba(156, 242, 191, 0.34), transparent 320px),
+          radial-gradient(circle at 78% 76%, rgba(226, 185, 83, 0.26), transparent 300px),
+          var(--paper);
+        background-size: 48px 48px, 48px 48px, auto, auto, auto;
+        padding: 96px;
+      }
+
+      .lockup {
+        display: grid;
+        justify-items: center;
+        gap: 36px;
+        width: min(720px, 100%);
+      }
+
+      .emblem {
+        display: grid;
+        width: 320px;
+        height: 320px;
+        place-items: center;
+        border-radius: 48px;
+        background:
+          conic-gradient(from 120deg, transparent 0 18%, rgba(156, 242, 191, 0.62) 24%, rgba(80, 213, 200, 0.32) 33%, transparent 43% 64%, rgba(226, 185, 83, 0.42) 72%, transparent 82% 100%),
+          #071712;
+        box-shadow: 0 46px 120px rgba(14, 43, 34, 0.2);
+      }
+
+      .emblem-inner {
+        display: grid;
+        width: 306px;
+        height: 306px;
+        place-items: center;
+        border-radius: 42px;
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.16), transparent 34%),
+          radial-gradient(circle at 30% 20%, rgba(156, 242, 191, 0.28), transparent 38%),
+          #071712;
+      }
+
+      svg {
+        width: 250px;
+        height: 250px;
+      }
+
+      .brand {
+        display: grid;
+        justify-items: center;
+        gap: 12px;
+      }
+
+      .kicker {
+        color: var(--moss);
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .name {
+        color: var(--ink);
+        font-size: 86px;
+        font-weight: 850;
+        letter-spacing: 0;
+        line-height: 0.94;
+      }
+
+      .line {
+        width: 360px;
+        height: 8px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--moss), var(--cyan), var(--gold));
+      }
+    </style>
+  </head>
+  <body>
+    <main class="artboard">
+      <section class="lockup" aria-label="Mantle SignalDesk logo lockup">
+        <div class="emblem">
+          <div class="emblem-inner">
+            <svg viewBox="0 0 96 96" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="shell" x1="22" x2="78" y1="10" y2="84" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#f7fff7" stop-opacity=".2" />
+                  <stop offset=".42" stop-color="#1f7a4d" />
+                  <stop offset="1" stop-color="#071712" />
+                </linearGradient>
+                <linearGradient id="mantle" x1="29" x2="71" y1="26" y2="68" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#9cf2bf" />
+                  <stop offset=".56" stop-color="#50d5c8" />
+                  <stop offset="1" stop-color="#e2b953" />
+                </linearGradient>
+                <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(34 38 -38 34 52 45)" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#9cf2bf" stop-opacity=".5" />
+                  <stop offset="1" stop-color="#9cf2bf" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <path d="M48 7 78 18.5v25.8c0 19.5-11.7 34.7-30 43.2-18.3-8.5-30-23.7-30-43.2V18.5L48 7Z" fill="url(#shell)" stroke="#9cf2bf" stroke-opacity=".5" stroke-width="2" />
+              <path d="M25 23.8 48 15l23 8.8v20.3c0 15.2-8.6 26.8-23 34.2-14.4-7.4-23-19-23-34.2V23.8Z" fill="url(#glow)" />
+              <path d="M31 29h34M29 42h38M31 55h34M35 25v38M48 20v56M61 25v38" stroke="#9cf2bf" stroke-opacity=".2" stroke-width="1.5" />
+              <path d="M28.5 63.5V32.5L48 61l19.5-28.5v31" stroke="url(#mantle)" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" />
+              <path d="M34 67.5h28" stroke="#9cf2bf" stroke-linecap="round" stroke-opacity=".86" stroke-width="3" />
+              <path d="M57.5 31c8 3.4 13.4 9.8 15.3 18.2" stroke="#50d5c8" stroke-linecap="round" stroke-width="3" />
+              <path d="M59 22.5c13 5.4 21.3 15.5 24.2 29" stroke="#9cf2bf" stroke-linecap="round" stroke-opacity=".74" stroke-width="2.5" />
+              <path d="M18.5 72.5c13.6 7 45 7 59-4.8" stroke="#e2b953" stroke-linecap="round" stroke-opacity=".56" stroke-width="2" />
+              <circle cx="27" cy="75" r="2.4" fill="#e2b953" />
+              <circle cx="48" cy="15" r="3.4" fill="#9cf2bf" />
+              <circle cx="48" cy="48" r="4.2" fill="#e2b953" />
+              <circle cx="73.5" cy="50.5" r="3.1" fill="#50d5c8" />
+            </svg>
+          </div>
+        </div>
+        <div class="brand">
+          <div class="kicker">Mantle</div>
+          <div class="name">SignalDesk</div>
+          <div class="line"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

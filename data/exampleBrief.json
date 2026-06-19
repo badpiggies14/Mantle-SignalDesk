@@ -1,0 +1,185 @@
+{
+  "title": "Distribution, not issuance, is the next bottleneck in onchain finance",
+  "thesis": "The next move in onchain finance is distribution, not issuance. Tokenized assets do not only need better issuance infrastructure. They need trusted agent discovery, pay-per-access data flows, verifiable research workflows, scalable settlement rails, and better distribution channels.",
+  "executiveSummary": "Tokenized assets are often framed as an issuance problem, but issuance alone does not create liquid global markets. The harder challenge is distribution: trusted discovery, reliable data access, agent-readable research, reputation-aware workflows, and scalable settlement. Mantle SignalDesk demonstrates how an agentic research workflow can evaluate that distribution layer without pretending the demo proves market demand by itself.",
+  "keyClaims": [
+    {
+      "claim": "Scalable EVM infrastructure matters because onchain finance apps need low-friction execution and broad developer compatibility.",
+      "supportLevel": "strong",
+      "confidence": 88,
+      "sourceId": "mantle-docs",
+      "whyItMatters": "Distribution breaks when settlement is expensive, slow, or hard for builders to integrate."
+    },
+    {
+      "claim": "Agent identity matters because future finance and research agents need discoverability, reputation, and validation.",
+      "supportLevel": "strong",
+      "confidence": 84,
+      "sourceId": "erc-8004",
+      "whyItMatters": "Analysts need to know which agent produced a claim and what trust model surrounds it."
+    },
+    {
+      "claim": "x402-style payments matter because agents need a simple way to pay for API and data access without traditional subscription friction.",
+      "supportLevel": "medium",
+      "confidence": 76,
+      "sourceId": "x402",
+      "whyItMatters": "Research quality improves when agents can unlock relevant paid sources as part of a transparent workflow."
+    },
+    {
+      "claim": "Evidence-backed research matters because onchain finance decisions need traceable claims, not just fluent summaries.",
+      "supportLevel": "medium",
+      "confidence": 72,
+      "sourceId": "signaldesk-risk-note",
+      "whyItMatters": "Reusable research workflows need confidence, source lineage, and visible uncertainty."
+    },
+    {
+      "claim": "Distribution readiness is a multi-factor problem across liquidity, trust, data access, compliance, and user-facing workflows.",
+      "supportLevel": "medium",
+      "confidence": 69,
+      "sourceId": "signaldesk-distribution-note",
+      "whyItMatters": "A single score helps judges and analysts scan the bottleneck without hiding the underlying trade-offs."
+    }
+  ],
+  "evidenceCards": [
+    {
+      "id": "ev-mantle-infra",
+      "claim": "Scalable EVM infrastructure is a prerequisite for practical distribution workflows.",
+      "sourceName": "Mantle Network documentation",
+      "sourceType": "official_docs",
+      "confidence": 88,
+      "summary": "Mantle provides official network and developer context for EVM-compatible onchain applications.",
+      "whyItMatters": "If tokenized assets are going to reach users through applications and agents, the underlying rails need to be usable by developers and cheap enough for repeated interaction.",
+      "risk": "Infrastructure relevance does not automatically create liquidity or demand."
+    },
+    {
+      "id": "ev-agent-identity",
+      "claim": "Agent identity and validation can make research outputs easier to audit and reuse.",
+      "sourceName": "ERC-8004 agent identity reference",
+      "sourceType": "protocol_spec",
+      "confidence": 84,
+      "summary": "ERC-8004 is used here as a conceptual reference for identity, reputation, and validation metadata.",
+      "whyItMatters": "A source-backed brief is stronger when downstream users can inspect which agent generated it and what trust assumptions apply.",
+      "risk": "This MVP is inspired by ERC-8004 but is not a deployed onchain registration."
+    },
+    {
+      "id": "ev-x402",
+      "claim": "Pay-per-access data flows can help agents retrieve premium sources at the moment of research.",
+      "sourceName": "x402 payment-required pattern",
+      "sourceType": "protocol_spec",
+      "confidence": 76,
+      "summary": "The demo simulates an HTTP 402 unlock pattern for premium research data.",
+      "whyItMatters": "Data access is part of distribution: agents need to discover, pay for, and cite information without brittle human subscription steps.",
+      "risk": "The page is a simulation and does not process real payments."
+    },
+    {
+      "id": "ev-http-402",
+      "claim": "Making payment-required states explicit helps users understand what is locked, why, and how it was unlocked.",
+      "sourceName": "HTTP 402 Payment Required",
+      "sourceType": "protocol_spec",
+      "confidence": 74,
+      "summary": "HTTP 402 provides the conceptual status code for payment-required resource access.",
+      "whyItMatters": "Research systems should expose access state rather than hiding source acquisition behind opaque prompts.",
+      "risk": "HTTP semantics alone do not solve settlement, fraud, privacy, or compliance."
+    },
+    {
+      "id": "ev-distribution-score",
+      "claim": "Distribution readiness requires measuring more than issuance capability.",
+      "sourceName": "SignalDesk demo note: distribution readiness",
+      "sourceType": "demo_source",
+      "confidence": 66,
+      "summary": "Demo-only scoring combines infrastructure, agents, data access, trust, liquidity, and compliance friction.",
+      "whyItMatters": "The scorecard turns a broad thesis into a structured decision surface.",
+      "risk": "Scores are deterministic demo estimates and require validation with live data."
+    },
+    {
+      "id": "ev-risk-radar",
+      "claim": "A credible research agent should preserve counterarguments and uncertainty.",
+      "sourceName": "SignalDesk demo note: risk radar",
+      "sourceType": "demo_source",
+      "confidence": 64,
+      "summary": "Demo-only risk analysis highlights weak assumptions, regulatory friction, liquidity, data reliability, and adoption risk.",
+      "whyItMatters": "Judges can see that the agent does not only write a bullish summary; it flags where the thesis could fail.",
+      "risk": "Risk severity is qualitative in v1."
+    }
+  ],
+  "distributionReadiness": {
+    "overall": 76,
+    "infrastructure": 84,
+    "agentCompatibility": 82,
+    "dataAccess": 80,
+    "trustLayer": 78,
+    "liquidity": 70,
+    "complianceFriction": 56
+  },
+  "risks": [
+    {
+      "title": "Liquidity does not arrive automatically",
+      "severity": "high",
+      "description": "Better rails and better research do not guarantee market depth, active buyers, or compelling tokenized products.",
+      "mitigation": "Pair the workflow with live liquidity dashboards, user segmentation, and demand-side research."
+    },
+    {
+      "title": "Regulatory friction can shape distribution",
+      "severity": "high",
+      "description": "Tokenized assets may face jurisdictional restrictions, transfer controls, and disclosure requirements.",
+      "mitigation": "Treat compliance as a scoring dimension and require source-specific legal review for production use."
+    },
+    {
+      "title": "Agent reputation is early",
+      "severity": "medium",
+      "description": "Identity metadata is useful, but reputation and validation need adoption before they become strong trust signals.",
+      "mitigation": "Show identity as demo-compatible and add real registry integration later."
+    },
+    {
+      "title": "Paid data can still be wrong",
+      "severity": "medium",
+      "description": "An x402-style unlock improves access accounting, but it does not prove that the unlocked data is accurate.",
+      "mitigation": "Score source type, freshness, directness, and contradictory evidence."
+    }
+  ],
+  "counterarguments": [
+    "Issuance infrastructure still matters; poor issuance UX can block distribution before it starts.",
+    "Some tokenized assets may win through regulated distribution partnerships rather than open agent workflows.",
+    "Agent-readable research can improve diligence, but it cannot replace domain experts, legal review, or live market data.",
+    "Mantle is relevant infrastructure in the stack, not a complete distribution solution by itself."
+  ],
+  "agentTrace": [
+    {
+      "step": "Normalize",
+      "status": "complete",
+      "detail": "Cleaned the thesis and identified distribution, tokenized assets, agents, data access, and settlement as core topics.",
+      "timestamp": "2026-06-19T09:00:00.000Z"
+    },
+    {
+      "step": "Plan",
+      "status": "complete",
+      "detail": "Split the thesis into questions about infrastructure, trust, paid data, evidence quality, and adoption risks.",
+      "timestamp": "2026-06-19T09:03:00.000Z"
+    },
+    {
+      "step": "Retrieve",
+      "status": "complete",
+      "detail": "Selected official Mantle context, protocol references, and clearly marked demo notes.",
+      "timestamp": "2026-06-19T09:06:00.000Z"
+    },
+    {
+      "step": "Extract",
+      "status": "complete",
+      "detail": "Converted source relevance into five traceable claims and six evidence cards.",
+      "timestamp": "2026-06-19T09:09:00.000Z"
+    },
+    {
+      "step": "Score",
+      "status": "warning",
+      "detail": "Raised confidence for official/protocol sources and downgraded demo interpretation where live validation is missing.",
+      "timestamp": "2026-06-19T09:12:00.000Z"
+    },
+    {
+      "step": "Write",
+      "status": "complete",
+      "detail": "Generated a risk-aware brief with counterarguments, conclusion, and exportable Markdown.",
+      "timestamp": "2026-06-19T09:15:00.000Z"
+    }
+  ],
+  "finalConclusion": "The distribution thesis is credible but not settled. Mantle is relevant as part of the infrastructure layer, while ERC-8004-style identity and x402-style paid access point toward a broader agentic finance workflow. The strongest next step is to connect this demo pipeline to live onchain data, real source retrieval, and verifiable agent registration.",
+  "exportMarkdown": "# Distribution, not issuance, is the next bottleneck in onchain finance\n\nMantle SignalDesk demo brief. Use the Export tab in the app to generate the full Markdown version."
+}

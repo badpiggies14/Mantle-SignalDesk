@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mantle-docs",
+    "name": "Mantle Network documentation",
+    "type": "official_docs",
+    "url": "https://docs.mantle.xyz/",
+    "summary": "Official Mantle documentation for network, developer, and ecosystem context.",
+    "relevance": "Mantle provides EVM-compatible infrastructure context for onchain finance applications that need practical settlement and developer compatibility."
+  },
+  {
+    "id": "mantle-site",
+    "name": "Mantle ecosystem overview",
+    "type": "official_docs",
+    "url": "https://www.mantle.xyz/",
+    "summary": "Official Mantle ecosystem entry point and public product context.",
+    "relevance": "Useful for positioning Mantle as infrastructure in a broader onchain finance distribution workflow, not as a single complete solution."
+  },
+  {
+    "id": "erc-8004",
+    "name": "ERC-8004 agent identity reference",
+    "type": "protocol_spec",
+    "url": "https://eips.ethereum.org/EIPS/eip-8004",
+    "summary": "Protocol reference used conceptually for agent identity, reputation, and validation layers.",
+    "relevance": "Agent-readable research needs discoverable identity and trust metadata so downstream tools can evaluate who produced a brief."
+  },
+  {
+    "id": "x402",
+    "name": "x402 payment-required pattern",
+    "type": "protocol_spec",
+    "url": "https://x402.org/",
+    "summary": "HTTP 402-inspired pattern for programmatic pay-per-access resources.",
+    "relevance": "Agent-paid research data becomes easier to reason about when the access event is explicit, priced, and traceable."
+  },
+  {
+    "id": "http-402",
+    "name": "HTTP 402 Payment Required",
+    "type": "protocol_spec",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402",
+    "summary": "Reference context for the Payment Required status code used by the x402 demo.",
+    "relevance": "The app simulates an HTTP-native unlock flow instead of pretending to process real payments."
+  },
+  {
+    "id": "signaldesk-distribution-note",
+    "name": "SignalDesk demo note: distribution readiness",
+    "type": "demo_source",
+    "url": "demo://signaldesk/distribution-readiness",
+    "summary": "Demo-only analyst note that frames tokenized assets as a distribution challenge.",
+    "relevance": "Marked demo source used to connect infrastructure, data access, agent trust, liquidity, and adoption into a single score."
+  },
+  {
+    "id": "signaldesk-risk-note",
+    "name": "SignalDesk demo note: risk radar",
+    "type": "demo_source",
+    "url": "demo://signaldesk/risk-radar",
+    "summary": "Demo-only risk note for weak assumptions, regulatory friction, liquidity gaps, and data reliability.",
+    "relevance": "Keeps the live brief honest by exposing limitations instead of overclaiming certainty."
+  }
+]

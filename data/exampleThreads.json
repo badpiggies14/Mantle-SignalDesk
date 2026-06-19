@@ -1,0 +1,5 @@
+{
+  "xThreadDraft": "I built Mantle SignalDesk for the Mantle Research Challenge. Most onchain finance research sounds smart, but the evidence trail is weak. SignalDesk turns a thesis into source-backed research briefs, evidence cards, confidence scoring, risk flags, transparent agent traces, an ERC-8004-inspired agent identity, and an x402-style source unlock demo. Core thesis: the next move in onchain finance is distribution, not issuance.",
+  "shortPostDraft": "Mantle SignalDesk turns onchain finance theses into traceable research briefs with evidence cards, confidence scores, risk flags, and agent traces. Demo thesis: distribution matters more than issuance for the next wave of tokenized assets.",
+  "submissionSummary": "A deterministic demo-ready research agent for Track 2 that helps analysts convert messy onchain finance theses into reusable, evidence-backed briefs."
+}

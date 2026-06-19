@@ -1,0 +1,21 @@
+{
+  "confidenceScoring": [
+    "Official or protocol sources start with higher confidence than demo interpretation.",
+    "Direct support increases confidence.",
+    "Indirect interpretation remains medium confidence.",
+    "Speculative claims are downgraded and should be flagged for validation."
+  ],
+  "distributionReadiness": {
+    "infrastructure": "Can the thesis run on scalable, developer-friendly onchain infrastructure?",
+    "agentCompatibility": "Can agents discover, invoke, and reuse the workflow?",
+    "dataAccess": "Can the workflow access useful data without brittle subscriptions?",
+    "trustLayer": "Is there identity, reputation, validation, or source traceability?",
+    "liquidity": "Does the idea have realistic paths to market depth and distribution?",
+    "complianceFriction": "How much regulatory or operational drag should analysts expect?"
+  },
+  "riskSeverity": {
+    "low": "Important caveat, but unlikely to invalidate the brief alone.",
+    "medium": "Material issue that should shape the conclusion.",
+    "high": "Core uncertainty that requires further validation before decisions."
+  }
+}
